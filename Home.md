@@ -7,3 +7,5 @@
 [Документация на коммерческую версию 5.5 на русском языке](https://github.com/maximkr/TrackStudio/blob/main/markdown_ru/index.md)
 
 [Документация на коммерческую версию 5.5 на английском языке](https://github.com/maximkr/TrackStudio/blob/main/markdown_en/index.md)
+
+[Назначение таблиц БД](https://github.com/maximkr/TrackStudio/wiki/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%8B-%D0%B1%D0%B0%D0%B7%D1%8B-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
